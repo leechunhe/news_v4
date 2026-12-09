@@ -368,5 +368,33 @@ cơ cấu tổ chức ngành Hải quan Việt Nam trong thời gian tới. Theo
       <author>Phần mềm ECUS</author>
       <detailUrl>/detail/news_39.html</detailUrl>
     </article>
+	<article>
+      <id>40</id>
+      <title>Thông báo vv xác nhận qua Khu vực giám sát tờ khai phi thuế quan.</title>
+      <pubDate>2026-09-08</pubDate>
+      <summary>Kể từ ngày 09/09/2026, Cục Hải quan sẽ triển khai chức năng tự động xác nhận qua khu vực giám sát đối với tờ khai xuất khẩu, nhập khẩu giữa DNCX và DN nội địa, giữa 2 DNCX, DNCX và chi nhánh.</summary>
+      <category>2</category>
+      <author>Phần mềm ECUS</author>
+      <detailUrl>/detail/news_40.html</detailUrl>
+    </article>
+	<article>
+      <id>41</id>
+      <title>Vv triển khai áp dụng Quy định chứng từ số hóa liên quan đến hàng hóa XNK tại hải quan KV II</title>
+      <pubDate>2026-09-21</pubDate>
+      <summary>Kể từ ngày 15/10/2026, Chi cục hải quan KV II  triển khai áp dụng Quy định tạm thời về định dạng thông điệp dữ liệu chứng từ điện tử liên quan đến hàng hóa nhập khẩu, xuất khẩu theo Quyết định số 1434/QĐ-CHQ.</summary>
+      <category>2</category>
+      <author>Phần mềm ECUS</author>
+      <detailUrl>/detail/news_41.html</detailUrl>
+    </article>
+	<article>
+      <id>42</id>
+      <title>V/v khẩn trương rà soát, làm sạch dữ liệu tài khoản khai báo hải quan và hướng dẫn tra cứu tình trạng thực hiện</title>
+      <pubDate>2026-12-09</pubDate>
+      <summary>Ngày 08/12/2026, Ban CNTT và Thống kê Hải quan - Cục Hải quan ban hành Công văn số 2387/QLVH, Công văn Số:3400 /HQKV18-CNTT ngày 07/12/2026 của Chi cục Hải quan KV 18V/v tiếp tục đôn đốc triển khai làm sạch dữ liệu doanh nghiệp trên Hệ thống Đăng ký và quản lý người sử dụng.</summary>
+      <category>2</category>
+	  <important>true</important>
+      <author>Phần mềm ECUS</author>
+      <detailUrl>/detail/news_42.html</detailUrl>
+    </article>
   </articles>
 </news_database>
