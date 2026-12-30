@@ -398,13 +398,23 @@ cơ cấu tổ chức ngành Hải quan Việt Nam trong thời gian tới. Theo
     </article>
 	<article>
       <id>43</id>
+      <title>V/v áp dụng chính sách thuế GTGT từ ngày 01/01/2027</title>
+      <pubDate>2026-12-30</pubDate>
+      <summary>Hết hiệu lực chính sách giảm 2% thuế suất thuế GTGT theo Công văn số 21274/BTC-CST ngày 25/12/2026 của Bộ Tài chính. </summary>
+      <category>2</category>
+	  <important>true</important>
+      <author>Phần mềm ECUS</author>
+      <detailUrl>/detail/news_43.html</detailUrl>
+    </article>
+	<article>
+      <id>44</id>
       <title>V/v thông báo thay đổi mã đơn vị hải quan, mã kho bãi, địa điểm giám sát tại Chi cục Hải quan khu vực III</title>
       <pubDate>2026-12-30</pubDate>
       <summary>Kể từ 00 giờ 00 phút ngày 01/01/2027, Chi cục Hải quan khu vực III chính thức vận hành tổ chức lại địa bàn quản lý đối với các đơn vị Hải quan cửa khẩu/Hải quan ngoài cửa khẩu trực thuộc, kèm theo việc cập nhật, điều chỉnh danh mục mã đơn vị hải quan và mã kho, bãi, địa điểm giám sát hải quan trên Hệ thống VNACCS/VCIS và các hệ thống nghiệp vụ hải quan liên quan.</summary>
       <category>2</category>
 	  <important>true</important>
       <author>Phần mềm ECUS</author>
-      <detailUrl>/detail/news_43.html</detailUrl>
+      <detailUrl>/detail/news_44.html</detailUrl>
     </article>
   </articles>
 </news_database>
